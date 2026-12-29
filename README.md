@@ -100,4 +100,5 @@ cargo test --manifest-path src-tauri/Cargo.toml --features custom-protocol
 - ❌ Add already compiled utility into releases
 
 ## Contacts
-Discord: [kotdemontoK](discord://-/users/451296162146811905)
+- Discord: [kotdemontoK](https://discord.com/users/451296162146811905)
+- Discord Server: https://discord.com/invite/2uKuBrYyrU
