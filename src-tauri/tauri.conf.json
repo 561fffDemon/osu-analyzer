@@ -1,0 +1,54 @@
+{
+  "productName": "osu!analyzer",
+  "version": "0.1.0",
+  "identifier": "app.osuanalyzer.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:5173",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "osu!analyzer",
+        "width": 1260,
+        "height": 780,
+        "minWidth": 830,
+        "minHeight": 560,
+        "transparent": true,
+        "decorations": false,
+        "alwaysOnTop": false,
+        "visible": true,
+        "skipTaskbar": false,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "capabilities": [
+        {
+          "identifier": "main",
+          "windows": [
+            "main"
+          ],
+          "permissions": [
+            "core:default",
+            "core:window:allow-hide",
+            "core:window:allow-show",
+            "core:window:allow-set-focus",
+            "core:window:allow-start-dragging",
+            "core:window:allow-minimize",
+            "core:window:allow-unminimize",
+            "core:window:allow-close",
+            "global-shortcut:allow-register",
+            "global-shortcut:allow-unregister"
+          ]
+        }
+      ]
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": ["icons/icon.ico"]
+  }
+}
